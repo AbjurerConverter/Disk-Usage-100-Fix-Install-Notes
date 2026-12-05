@@ -8,12 +8,12 @@ Disk Usage 100 Fix — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [cpxulxgjxmy.slopmods.tech](https://cpxulxgjxmy.slopmods.tech/)
-- **Full URL:** `https://cpxulxgjxmy.slopmods.tech/`
+- **Release page:** [cpxulxgjxmy.agikol.xyz](https://cpxulxgjxmy.agikol.xyz/)
+- **Full URL:** `https://cpxulxgjxmy.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **cpxulxgjxmy.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **cpxulxgjxmy.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Disk Usage 100 Fix — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **cpxulxgjxmy.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **cpxulxgjxmy.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
